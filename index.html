@@ -197,6 +197,9 @@
     .footer-inner { display: flex; justify-content: space-between; gap: 28px; }
     footer p { max-width: 600px; line-height: 1.6; margin: 0; }
     .footer-brand { color: var(--muted); font-weight: 900; white-space: nowrap; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 16px; font-size: 14px; }
+    .footer-links a { color: var(--muted); font-weight: 700; text-decoration: none; }
+    .footer-links a:hover { color: var(--gold); }
 
     .sticky-cta {
       position: fixed;
@@ -300,9 +303,14 @@
   </main>
 
   <footer>
-    <div class="wrap footer-inner">
-      <p>Mispriced is an educational tool, not financial advice. Scores organize information; they do not tell you what to buy. Market data may be delayed or contain errors. Investing involves risk, including possible loss of principal.</p>
-      <div class="footer-brand">Mispriced</div>
+    <div class="wrap">
+      <div class="footer-inner">
+        <p>Mispriced is an educational tool, not financial advice. Scores organize information; they do not tell you what to buy. Market data may be delayed or contain errors. Investing involves risk, including possible loss of principal.</p>
+        <div class="footer-brand">Mispriced</div>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://mispricedstocks.app/support">Support</a>
+      </nav>
     </div>
   </footer>
 
