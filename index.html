@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mispriced scores any stock for value and safety with the math shown, estimates what it could be worth in 5 years, flags earnings cliffs and traps, and scans the whole market daily for its Top 10 picks.">
+  <meta name="description" content="Mispriced scores any stock for value and safety — with the math shown. It flags earnings cliffs and traps, and scans the whole market daily for its Top 10 picks.">
   <meta name="theme-color" content="#050505">
   <title>Mispriced — Know what a stock is worth</title>
   <link rel="icon" href="https://app.mispricedstocks.app/icon-192.png">
@@ -245,10 +245,9 @@
     <div class="wrap hero">
       <img src="https://app.mispricedstocks.app/icon-512.png" alt="Mispriced app icon">
       <h1>Mis<span class="gold-text">priced</span></h1>
-      <p class="hero-line">A stock research app that <strong>scores any stock for value and safety, shows the math behind the score</strong>, and estimates what it could be worth in 5 years.</p>
+      <p class="hero-line">Score any stock for <strong>value and safety</strong> — with <strong>the math shown</strong>.</p>
       <a class="btn btn-gold" href="https://app.mispricedstocks.app/">Continue to the app <span aria-hidden="true">→</span></a>
-      <p class="cta-caption">Starts with 2 quick questions — about 30 seconds — then you're in.</p>
-      <p class="micro">Early-access beta — free for everyone while we gather feedback.</p>
+      <p class="cta-caption">A few quick questions — about a minute — then you're in.</p>
       <p class="micro" id="beta-spots" hidden></p>
     </div>
 
@@ -260,7 +259,7 @@
         </article>
         <article class="entry-step">
           <span class="entry-num" aria-hidden="true">2</span>
-          <p>Answer 2 quick questions</p>
+          <p>Answer a few quick questions</p>
         </article>
         <article class="entry-step">
           <span class="entry-num" aria-hidden="true">3</span>
@@ -286,7 +285,7 @@
     <section class="final" id="waitlist">
       <div class="wrap">
         <h2 id="final-h">Ready when you are</h2>
-        <p id="final-p">Tap below to continue to the app — 2 quick questions, then you're in.</p>
+        <p id="final-p">Tap below to continue to the app — a few quick questions, then you're in.</p>
         <a class="btn btn-gold final-cta" id="final-cta" href="https://app.mispricedstocks.app/">Continue to the app →</a>
         <!-- Waitlist mode (beta full): hidden unless the Worker reports
              every beta spot taken; the script at the bottom of the page
@@ -316,7 +315,7 @@
 
   <div class="sticky-cta" aria-label="Continue to the Mispriced app">
     <div class="wrap sticky-cta-inner">
-      <span class="sticky-cta-text">Free beta · 2 questions · 30 seconds</span>
+      <span class="sticky-cta-text">Free beta · About a minute</span>
       <a class="btn btn-gold" href="https://app.mispricedstocks.app/">Continue to the app →</a>
     </div>
   </div>
@@ -409,7 +408,7 @@
           if (left > 0) {
             var line = document.getElementById('beta-spots');
             if (line) {
-              line.textContent = 'Beta is limited to ' + cap + ' members — ' + left + ' spots left.';
+              line.textContent = 'Free beta — limited to ' + cap + ' members, ' + left + ' spots left.';
               line.hidden = false;
             }
           }
