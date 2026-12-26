@@ -247,8 +247,6 @@
       <h1>A watchlist you trust.<br>Buys you can explain.<br><span class="gold-text">No more tips and hope.</span></h1>
       <p class="hero-line">Score any stock for <strong>value and safety</strong> — with <strong>the math shown</strong>.</p>
       <a class="btn btn-gold" href="https://app.mispricedstocks.app/">Continue to the app <span aria-hidden="true">→</span></a>
-      <p class="cta-caption">A few quick questions — about a minute — then you're in.</p>
-      <p class="micro" id="beta-spots" hidden></p>
     </div>
 
     <section class="entry-path" aria-label="How to continue to the app">
@@ -404,14 +402,9 @@
         var cap = (typeof st.cap === 'number') ? st.cap : 50;
         var count = (typeof st.count === 'number') ? st.count : 0;
         if (st.open) {
-          var left = cap - count;
-          if (left > 0) {
-            var line = document.getElementById('beta-spots');
-            if (line) {
-              line.textContent = 'Free beta — limited to ' + cap + ' members, ' + left + ' spots left.';
-              line.hidden = false;
-            }
-          }
+          /* Hero caption lines removed at Justin's direction
+           * (2026-12-26); beta status still drives the full /
+           * waitlist state below. */
         } else {
           applyFull(cap);
         }
